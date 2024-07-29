@@ -37,7 +37,7 @@ In this project, I acted as a Data Scientist for the INN Hotels group that was f
 
 #EDA, #ClassificationModel, #LinearRegressionAssumptions, #BusinessInsights
 
-
+This project not only sharpened my skills in classification modeling and EDA but also demonstrated my ability to develop actionable ML solutions that drive operational efficiency and strategic decision-making, positioning me well for roles in data science and business analytics.
 
 # Welcome to My ReCell Project Work!
 <p align="center">
