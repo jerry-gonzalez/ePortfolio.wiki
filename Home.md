@@ -1,3 +1,29 @@
+# Welcome to My Trade & Ahead Project Work!
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/trade_ahead.jpeg" alt="Alt text" width="50%">
+</p>
+
+# Welcome to My ReneWind Project Work!
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/renewind.jpeg" alt="Alt text" width="50%">
+</p>
+
+# Welcome to My Easy Visa Project Work!
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/easy_visa.jpeg" alt="Alt text" width="50%">
+</p>
+
+# Welcome to My INN Hotel Project Work!
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_Hotel.jpeg" alt="Alt text" width="50%">
+</p>
+
+# Welcome to My ReCell Project Work!
+<p align="center">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/recell.jpeg" alt="Alt text" width="50%">
+</p>
+
+
 # Welcome to My eNews Express Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/enews.jpeg" alt="Alt text" width="50%">
