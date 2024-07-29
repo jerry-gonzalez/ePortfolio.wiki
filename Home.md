@@ -1,3 +1,6 @@
+# Welcome to My Data Science ePortfolio!
+## The ePortfolio contains seven (7) real-world projects that were completed as part of the University of Texas at Austin's Post Graduate Program in Data Science and Analytics, offered by Great Learning. Each project was written in Python using various key libraries such as: NumPy, Pandas, Matplotlib, and SciPyScikit-learn.
+
 # Welcome to My Trade & Ahead Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/trade_ahead.jpeg" alt="Alt text" width="50%">
