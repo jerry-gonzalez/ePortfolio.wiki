@@ -23,13 +23,32 @@
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/recell.jpeg" alt="Alt text" width="50%">
 </p>
 
+I successfully completed the ReCell project as part of the Supervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my supervised learning (linear regression modeling), exploratory data analysis, and data science expertise.
+
+### Project Overview:
+In this project, I acted as a Data Scientist for a new startup company (ReCell) that was focused on selling used and reburbished mobile devices. My objective was to analyze the data provided and build a linear regression model to predict the price of a used phone/tablet and identify factors that significantly influence it. By gaining insights in this dynamic pricing, ReCell can dynamically adjust pricing in response to market fluctuations, customer preferences, and changes in competitive landscapes. It is anticipated that this dynamic pricing model will give ReCell a competive edge, as a startup, to penetrate and become profitable in the used device industry.
+
+* [ReCell Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_ReCell)
+* [ReCell Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_ReCell/Project3_recell_JerryGonzalez.html)
+
+### Skills Demonstrated:
+- **Data Cleaning and Preprocessing:** Ensured high-quality data for analysis through extensive data manipulation.
+- **Descriptive Statistics:** Summarized data with measures like mean, median, and standard deviation.
+- **Data Visualization:** Created visual representations of data to communicate insights effectively.
+- **Feature Engineering:** Developed new features to enhance model performance.
+- **Correlation Analysis:** Identified significant predictors by examining variable relationships.
+- **Machine Learning Algorithms:** Applied supervised learning techniques to predict outcomes and validate hypotheses.
+
+#EDA, #LinearRegression, #LinearRegressionAssumptions, #BusinessInsights
 
 # Welcome to My eNews Express Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/enews.jpeg" alt="Alt text" width="50%">
 </p>
 
-I successfully completed the eNews Express project as part of the Business Statistics Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my business statistics, exploratory data analysis, and data science expertise.
+I successfully completed the eNews Express project as part of the Business Statistics Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my business statistics, exploratory data analysis, and data science expertise.
+
+This project not only honed my technical skills building linear regression models but also enhanced my ability to derive actionable insights from data, preparing me thoroughly for a Data Science role.
 
 ### Project Overview:
 In this project, I acted as a Data Scientist for an electronic news company. My objective was to evaluate the effectiveness of a new landing page for the online news portal, E-news Express, in attracting new subscribers. Through statistical analysis, A/B testing, and data visualization, I assessed key metrics such as conversion rates and time spent on the page. Additionally, I examined the relationship between conversion rates and preferred language to provide comprehensive insights.
@@ -57,7 +76,7 @@ This project not only honed my technical skills but also enhanced my ability to 
    <img src="https://jerry-gonzalez.github.io/FoodHub/img/python_foodhub.jpeg" alt="Alt text" width="50%">
 </p>
 
-I successfully completed the FoodHub project as part of the Python Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my python, exploratory data analysis, and data science expertise.
+I successfully completed the FoodHub project as part of the Python Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my python, exploratory data analysis, and data science expertise.
 
 ### Project Overview:
 In this project, I assumed the role of a Data Scientist for a food aggregator company. The company stored data on various orders made by registered customers through their online portal and sought actionable insights to improve their business. I conducted a comprehensive data analysis to answer key questions posed by the Data Science team, aiming to provide valuable insights for business improvement.
