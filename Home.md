@@ -1,6 +1,6 @@
 # Welcome to My eNews Express Project Work!
 <p align="center">
-   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/img/enews.jpeg" alt="Alt text" width="50%">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/enews.jpeg" alt="Alt text" width="50%">
 </p>
 
 I successfully completed the eNews Express project as part of the Business Statistics Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my business statistics, exploratory data analysis, and data science expertise.
