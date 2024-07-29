@@ -28,8 +28,8 @@ I successfully completed the ReCell project as part of the Supervised Learning F
 ### Project Overview:
 In this project, I acted as a Data Scientist for a new startup company (ReCell) that was focused on selling used and reburbished mobile devices. My objective was to analyze the data provided and build a linear regression model to predict the price of a used phone/tablet and identify factors that significantly influence it. By gaining insights in this dynamic pricing, ReCell can dynamically adjust pricing in response to market fluctuations, customer preferences, and changes in competitive landscapes. It is anticipated that this dynamic pricing model will give ReCell a competive edge, as a startup, to penetrate and become profitable in the used device industry.
 
-* [ReCell Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_ReCell)
-* [ReCell Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_ReCell/Project3_recell_JerryGonzalez.html)
+* [ReCell Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_recell)
+* [ReCell Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_recell/Project3_recell_JerryGonzalez.html)
 
 ### Skills Demonstrated:
 - **Data Cleaning and Preprocessing:** Ensured high-quality data for analysis through extensive data manipulation.
