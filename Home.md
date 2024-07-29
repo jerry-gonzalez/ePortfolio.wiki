@@ -35,7 +35,7 @@ In this project, I acted as a Data Scientist for the INN Hotels group that was f
 - **Correlation Analysis:** Identified significant predictors by examining variable relationships.
 - **Supervised Learning Algorithms:** Developed and evaluated classification regression models to predict hotel booking cancellations. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
 
-#EDA, #ClassificationModel, #LinearRegressionAssumptions, #BusinessInsights
+#EDA, #ClassificationModel, #DecisionTree, #LinearRegressionAssumptions, #BusinessInsights
 
 This project not only sharpened my skills in classification modeling and EDA but also demonstrated my ability to develop actionable ML solutions that drive operational efficiency and strategic decision-making, positioning me well for roles in data science and business analytics.
 
