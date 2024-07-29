@@ -32,12 +32,14 @@ In this project, I acted as a Data Scientist for a new startup company (ReCell) 
 * [ReCell Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_recell/Project3_recell_JerryGonzalez.html)
 
 ### Skills Demonstrated:
-- **Data Cleaning and Preprocessing:** Ensured high-quality data for analysis through extensive data manipulation.
+- **Data Cleaning and Preprocessing:** Conducted thorough data cleaning to handle missing values, outliers, and inconsistencies, ensuring a reliable dataset for analysis. This involved data normalization, encoding categorical variables, and addressing data imbalances.
+- **Exploratory Data Analysis (EDA):** Utilized EDA techniques to uncover patterns, trends, and anomalies in the dataset, enhancing overall data insights.
 - **Descriptive Statistics:** Summarized data with measures like mean, median, and standard deviation.
 - **Data Visualization:** Created visual representations of data to communicate insights effectively.
-- **Feature Engineering:** Developed new features to enhance model performance.
+- **Feature Engineering and Selection:** Created and selected relevant features to improve model accuracy and interpretability.
 - **Correlation Analysis:** Identified significant predictors by examining variable relationships.
 - **Machine Learning Algorithms:** Applied supervised learning techniques to predict outcomes and validate hypotheses.
+- **Supervised Learning Algorithms:** Developed and evaluated linear regression models to predict used device prices. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
 
 #EDA, #LinearRegression, #LinearRegressionAssumptions, #BusinessInsights
 
