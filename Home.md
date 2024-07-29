@@ -38,7 +38,6 @@ In this project, I acted as a Data Scientist for a new startup company (ReCell) 
 - **Data Visualization:** Created visual representations of data to communicate insights effectively.
 - **Feature Engineering and Selection:** Created and selected relevant features to improve model accuracy and interpretability.
 - **Correlation Analysis:** Identified significant predictors by examining variable relationships.
-- **Machine Learning Algorithms:** Applied supervised learning techniques to predict outcomes and validate hypotheses.
 - **Supervised Learning Algorithms:** Developed and evaluated linear regression models to predict used device prices. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
 
 #EDA, #LinearRegression, #LinearRegressionAssumptions, #BusinessInsights
