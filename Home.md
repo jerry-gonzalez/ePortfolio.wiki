@@ -8,7 +8,7 @@ I successfully completed the eNews Express project as part of the Business Stati
 ### Project Overview:
 In this project, I assumed the role of a Data Scientist for an electronic news company. In this project, I used statistical analysis, a/b testing, and visualization to decide whether the new landing page of an online news portal (E-news Express) is effective enough to gather new subscribers or not. The simulated dataset contained important metrics such as converted status and time spent on the page that helped to conclude the effectiveness of the new landing page. Apart from that, the dependence of conversion on the preferred language was also analyzed in this project.
 
-* [eNews Express Project Description](https://jerry-gonzalez.github.io/ePortfolio/)
+* [eNews Express Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress)
 * [eNews Express Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress/Project2_ENews_Express_JerryGonzalez.html)
 
 ### Skills Demonstrated:
