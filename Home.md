@@ -15,7 +15,7 @@
 
 # Welcome to My INN Hotel Project Work!
 <p align="center">
-   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_Hotel.jpeg" alt="Alt text" width="50%">
+   <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_hotel.jpeg" alt="Alt text" width="50%">
 </p>
 
 # Welcome to My ReCell Project Work!
