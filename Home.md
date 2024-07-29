@@ -6,20 +6,25 @@
 I successfully completed the eNews Express project as part of the Business Statistics Foundations module in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my business statistics, exploratory data analysis, and data science expertise.
 
 ### Project Overview:
-In this project, I assumed the role of a Data Scientist for an electronic news company. In this project, I used statistical analysis, a/b testing, and visualization to decide whether the new landing page of an online news portal (E-news Express) is effective enough to gather new subscribers or not. The simulated dataset contained important metrics such as converted status and time spent on the page that helped to conclude the effectiveness of the new landing page. Apart from that, the dependence of conversion on the preferred language was also analyzed in this project.
+In this project, I acted as a Data Scientist for an electronic news company. My objective was to evaluate the effectiveness of a new landing page for the online news portal, E-news Express, in attracting new subscribers. Through statistical analysis, A/B testing, and data visualization, I assessed key metrics such as conversion rates and time spent on the page. Additionally, I examined the relationship between conversion rates and preferred language to provide comprehensive insights.
 
 * [eNews Express Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress)
 * [eNews Express Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress/Project2_ENews_Express_JerryGonzalez.html)
 
 ### Skills Demonstrated:
-Hypothesis Testing:
-a/b Testing:
-Data Visualization:
-Statistical Inference:
+- **Data Cleaning and Preprocessing:** Ensured high-quality data for analysis through extensive data manipulation.
+- **Descriptive Statistics:** Summarized data with measures like mean, median, and standard deviation.
+- **Hypothesis Testing:** Formulated and tested hypotheses to derive meaningful conclusions.
+- **A/B Testing:** Implemented A/B testing to compare the performance of different landing pages.
+- **Data Visualization:** Created visual representations of data to communicate insights effectively.
+- **Feature Engineering:** Developed new features to enhance model performance.
+- **Correlation Analysis:** Identified significant predictors by examining variable relationships.
+- **Machine Learning Algorithms:** Applied supervised learning techniques to predict outcomes and validate hypotheses.
+- **Statistical Inference:** Applied statistical methods to make data-driven decisions.
 
-**#ExploratoryDataAnalysis, #UnivariateAnalysis, #BivariateAnalysis, #Python, #a/bTesting, #hypothesisTesting, #dataVisualization, #statisicalInference**
+**#ExploratoryDataAnalysis, #UnivariateAnalysis, #BivariateAnalysis, #Python, #a/bTesting, #HypothesisTesting, #DataVisualization, #FeatureEngineering, #CorrelationAnalysis, #MachineLearning, #StatisticalInference**
 
-This project not only honed my technical skills but also enhanced my ability to derive actionable insights from data, making me well-prepared for a Data Science role.
+This project not only honed my technical skills but also enhanced my ability to derive actionable insights from data, preparing me thoroughly for a Data Science role.
 
 # Welcome to My FoodHub Project Work!
 <p align="center">
