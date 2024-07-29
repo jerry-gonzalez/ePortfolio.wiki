@@ -18,6 +18,27 @@
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_hotel.jpeg" alt="Alt text" width="50%">
 </p>
 
+I successfully completed the INN Hotel project as part of the Supervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my supervised learning (classification modeling), exploratory data analysis, and data science expertise.
+
+### Project Overview:
+In this project, I acted as a Data Scientist for the INN Hotels group that was facing problems with the high number of booking cancellations for their chain of hotels. My objective was to develop a Machine Learning (ML) solution capable of accurately predicting booking cancellations in advance. This predictive model will empower INN Hotels Group to anticipate and proactively address potential cancellations, thereby minimizing revenue loss, optimizing resource allocation, and enhancing overall operational efficiency. This will also allow INN Hotel to institute new profitably policies on cancellations and refunds.
+
+* [INN Hotels Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj4_INN_hotels)
+* [Inn Hotels Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj4_INN_hotels/Project4_INNHotels_JerryGonzalez.html)
+
+### Skills Demonstrated:
+- **Data Cleaning and Preprocessing:** Conducted thorough data cleaning to handle missing values, outliers, and inconsistencies, ensuring a reliable dataset for analysis. This involved data normalization, encoding categorical variables, and addressing data imbalances.
+- **Exploratory Data Analysis (EDA):** Utilized EDA techniques to uncover patterns, trends, and anomalies in the dataset, enhancing overall data insights.
+- **Descriptive Statistics:** Summarized data with measures like mean, median, and standard deviation.
+- **Data Visualization:** Created visual representations of data to communicate insights effectively.
+- **Feature Engineering and Selection:** Created and selected relevant features to improve model accuracy and interpretability.
+- **Correlation Analysis:** Identified significant predictors by examining variable relationships.
+- **Supervised Learning Algorithms:** Developed and evaluated classification regression models to predict hotel booking cancellations. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
+
+#EDA, #ClassificationModel, #LinearRegressionAssumptions, #BusinessInsights
+
+
+
 # Welcome to My ReCell Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/recell.jpeg" alt="Alt text" width="50%">
@@ -41,6 +62,8 @@ In this project, I acted as a Data Scientist for a new startup company (ReCell) 
 - **Supervised Learning Algorithms:** Developed and evaluated linear regression models to predict used device prices. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
 
 #EDA, #LinearRegression, #LinearRegressionAssumptions, #BusinessInsights
+
+This project not only refined my technical proficiency in linear regression and EDA but also equipped me with the expertise to translate complex data into strategic business decisions, directly preparing me for impactful roles in data science and analytics.
 
 # Welcome to My eNews Express Project Work!
 <p align="center">
