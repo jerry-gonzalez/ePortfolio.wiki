@@ -39,6 +39,12 @@ In the EasyVisa project, I played the role of a Data Scientist from the Office o
 - **Imbalanced Data Handling:** Implemented strategies to address class imbalance in the dataset, improving model accuracy for minority classes.
 - **Model Deployment:** Prepared the model for deployment, ensuring it can be integrated into Visa's application processing system to automate decision-making.
 
+#BaggingClassifier, #GridSearchCV, #FeatureSelection, #HyperparameterTuning, #MachineLearning, #DataPreprocessing, #ModelEvaluation, #CrossValidation, #RandomForest, #AdaBoost, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore
+
+This project not only sharpened my skills in advanced classification modeling, feature engineering, and model deployment but also demonstrated my capability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
+
+
+
 # Welcome to My INN Hotel Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_hotel.jpeg" alt="Alt text" width="50%">
