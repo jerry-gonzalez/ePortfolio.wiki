@@ -21,6 +21,24 @@
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/easy_visa.jpeg" alt="Alt text" width="50%">
 </p>
 
+I successfully completed the EasyVisa project as part of the Supervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my supervised learning (using ensemble techniques such as bagging and boosting), hyper parameter tuning, exploratory data analysis, and data science expertise.
+
+### Project Overview:
+
+In this project, I acted as a Data Scientist for Visa Inc., tasked with developing a machine learning solution to predict the approval status of Visa applications. The objective was to create a predictive model that can accurately determine whether a visa application will be approved or denied. This model aims to streamline the application review process, reduce manual workload, and improve decision-making efficiency.
+
+* [Easy Visa Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_EasyVisa_JerryGonzalez.html)
+
+### Skills Demonstrated:
+- **Data Cleaning and Preprocessing:** Conducted extensive data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
+- **Exploratory Data Analysis (EDA):** Applied EDA techniques to discover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
+- **Data Visualization:** Created various visualizations to effectively communicate data insights and support decision-making.
+- Feature Engineering and Selection: Engineered new features to enhance model performance and conducted feature selection to identify the most relevant predictors.
+- **Correlation Analysis:** Examined relationships between variables to determine significant predictors and understand data dependencies.
+- **Supervised Learning Algorithms:** Developed and evaluated several classification models, including logistic regression, decision trees, and random forests, to predict visa application outcomes. Employed model validation techniques such as cross-validation to ensure model robustness and reliability.
+- **Imbalanced Data Handling:** Implemented strategies to address class imbalance in the dataset, improving model accuracy for minority classes.
+- **Model Deployment:** Prepared the model for deployment, ensuring it can be integrated into Visa's application processing system to automate decision-making.
+
 # Welcome to My INN Hotel Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/INN_hotel.jpeg" alt="Alt text" width="50%">
@@ -43,9 +61,9 @@ In this project, I acted as a Data Scientist for the INN Hotels group that was f
 - **Correlation Analysis:** Identified significant predictors by examining variable relationships.
 - **Supervised Learning Algorithms:** Developed and evaluated classification regression models to predict hotel booking cancellations. Conducted model validation using techniques such as cross-validation and residual analysis to ensure model reliability and performance.
 
-#EDA, #ClassificationModel, #DecisionTree, #LinearRegressionAssumptions, #BusinessInsights
+#BaggingClassifier, #GridSearchCV, #HyperparameterTuning, #ModelEvaluation, #CrossValidation, #RandomForest, #AdaBoost, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore, #F1Score
 
-This project not only sharpened my skills in classification modeling and EDA but also demonstrated my ability to develop actionable ML solutions that drive operational efficiency and strategic decision-making, positioning me well for roles in data science and business analytics.
+This project not only sharpened my skills in advanced classification modeling, feature engineering, and model deployment but also demonstrated my capability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
 
 # Welcome to My ReCell Project Work!
 <p align="center">
