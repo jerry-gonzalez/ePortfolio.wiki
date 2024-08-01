@@ -25,7 +25,7 @@ I successfully completed the EasyVisa project as part of the Supervised Learning
 
 ### Project Overview:
 
-In this project, I acted as a Data Scientist for Visa Inc., tasked with developing a machine learning solution to predict the approval status of Visa applications. The objective was to create a predictive model that can accurately determine whether a visa application will be approved or denied. This model aims to streamline the application review process, reduce manual workload, and improve decision-making efficiency.
+In the EasyVisa project, I played the role of a Data Scientist from the Office of Foreign Labor Certification (OFLC). The OFLC faced the challenge of efficiently processing an increasing number of employer applications for temporary and permanent labor certifications, which had surged by nine percent annually. My objective was to develop a Machine Learning (ML) solution to streamline the visa approval process by recommending profiles of applicants with higher chances of approval, considering key influencing factors. This model would expedite the visa certification process, ensuring compliance with statutory requirements and protecting US workers' wages and working conditions.
 
 * [Easy Visa Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_EasyVisa_JerryGonzalez.html)
 
@@ -49,7 +49,6 @@ I successfully completed the INN Hotel project as part of the Supervised Learnin
 ### Project Overview:
 In this project, I acted as a Data Scientist for the INN Hotels group that was facing problems with the high number of booking cancellations for their chain of hotels. My objective was to develop a Machine Learning (ML) solution capable of accurately predicting booking cancellations in advance. This predictive model will empower INN Hotels Group to anticipate and proactively address potential cancellations, thereby minimizing revenue loss, optimizing resource allocation, and enhancing overall operational efficiency. This will also allow INN Hotel to institute new profitably policies on cancellations and refunds.
 
-* [INN Hotels Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj4_INN_hotels)
 * [Inn Hotels Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj4_INN_hotels/Project4_INNHotels_JerryGonzalez.html)
 
 ### Skills Demonstrated:
@@ -75,7 +74,6 @@ I successfully completed the ReCell project as part of the Supervised Learning F
 ### Project Overview:
 In this project, I acted as a Data Scientist for a new startup company (ReCell) that was focused on selling used and reburbished mobile devices. My objective was to analyze the data provided and build a linear regression model to predict the price of a used phone/tablet and identify factors that significantly influence it. By gaining insights in this dynamic pricing, ReCell can dynamically adjust pricing in response to market fluctuations, customer preferences, and changes in competitive landscapes. It is anticipated that this dynamic pricing model will give ReCell a competive edge, as a startup, to penetrate and become profitable in the used device industry.
 
-* [ReCell Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_recell)
 * [ReCell Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj3_recell/Project3_recell_JerryGonzalez.html)
 
 ### Skills Demonstrated:
@@ -103,7 +101,6 @@ This project not only honed my technical skills building linear regression model
 ### Project Overview:
 In this project, I acted as a Data Scientist for an electronic news company. My objective was to evaluate the effectiveness of a new landing page for the online news portal, E-news Express, in attracting new subscribers. Through statistical analysis, A/B testing, and data visualization, I assessed key metrics such as conversion rates and time spent on the page. Additionally, I examined the relationship between conversion rates and preferred language to provide comprehensive insights.
 
-* [eNews Express Project Description](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress)
 * [eNews Express Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj2_eNewsExpress/Project2_ENews_Express_JerryGonzalez.html)
 
 ### Skills Demonstrated:
@@ -131,7 +128,6 @@ I successfully completed the FoodHub project as part of the Python Foundations c
 ### Project Overview:
 In this project, I assumed the role of a Data Scientist for a food aggregator company. The company stored data on various orders made by registered customers through their online portal and sought actionable insights to improve their business. I conducted a comprehensive data analysis to answer key questions posed by the Data Science team, aiming to provide valuable insights for business improvement.
 
-* [FoodHub Project Description](https://jerry-gonzalez.github.io/FoodHub/)
 * [FoodHub Python Code and Analysis](https://jerry-gonzalez.github.io/FoodHub/Project1_FoodHub_JerryGonzalez.html)
 
 ### Skills Demonstrated: 
