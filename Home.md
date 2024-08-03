@@ -40,14 +40,15 @@ In the ReneWind project, I played the role of a Data Scientist for a company foc
 * [ReneWind Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_ReneWind_JerryGonzalez.html)
 
 Skills Demonstrated:
-Data Cleaning and Preprocessing: Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
-Exploratory Data Analysis (EDA): Applied EDA techniques to discover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
-Data Visualization: Created various visualizations to effectively communicate data insights and support decision-making.
-Feature Engineering and Selection: Engineered new features to enhance model performance and conducted feature selection to identify the most relevant predictors.
-Correlation Analysis: Examined relationships between variables to determine significant predictors and understand data dependencies.
-Supervised Learning Algorithms: Developed and evaluated several classification models, including logistic regression, decision trees, and random forests, to predict generator failures. Employed model validation techniques such as cross-validation to ensure model robustness and reliability.
-Imbalanced Data Handling: Implemented strategies to address class imbalance in the dataset, improving model accuracy for minority classes.
-Hyperparameter Tuning: Used techniques like GridSearchCV to optimize model parameters and enhance performance.
+* **Data Cleaning and Preprocessing:** Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
+* **Exploratory Data Analysis (EDA):** Applied EDA techniques to discover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
+* **Data Visualization:** Created various visualizations to effectively communicate data insights and support decision-making.
+* **Feature Engineering and Selection:** Engineered new features to enhance model performance and conducted feature selection to identify the most relevant predictors.
+* **Correlation Analysis:** Examined relationships between variables to determine significant predictors and understand data dependencies.
+* **Supervised Learning Algorithms:** Developed and evaluated several classification models, including logistic regression, decision trees, and random forests, to predict generator failures. Employed model validation techniques such as cross-validation to ensure model robustness and reliability.
+* **Imbalanced Data Handling:** Implemented strategies to address class imbalance in the dataset, improving model accuracy for minority classes.
+* **Hyperparameter Tuning:** Used techniques like GridSearchCV to optimize model parameters and enhance performance.
+
 #EDA, #ClassificationModel, #HyperparameterTuning, #MachineLearning, #DataPreprocessing, #ModelEvaluation, #CrossValidation, #RandomForest, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore
 
 This project not only honed my skills in classification modeling and predictive maintenance but also demonstrated my ability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
