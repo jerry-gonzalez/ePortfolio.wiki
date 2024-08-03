@@ -37,7 +37,7 @@ I successfully completed the ReneWind project as part of the Supervised Learning
 ### Project Overview:
 In the ReneWind project, I played the role of a Data Scientist for a company focused on improving the machinery and processes involved in wind energy production. "ReneWind" aimed to leverage machine learning to predict generator failures in wind turbines using sensor data. The objective was to develop a predictive maintenance model to identify potential failures before they occur, thereby reducing operational and maintenance costs. By analyzing various environmental factors and turbine-specific features, the model helps in proactive maintenance and operational efficiency.
 
-* [ReneWind Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_ReneWind_JerryGonzalez.html)
+* [ReneWind Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj6_reneWind/Project6_ReneWind_JerryGonzalez.html)
 
 ### Skills Demonstrated:
 * **Data Cleaning and Preprocessing:** Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
