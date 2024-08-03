@@ -1,5 +1,5 @@
 # Welcome to My Data Science ePortfolio!
-#### The ePortfolio contains seven (7) real-world projects that were completed as part of the University of Texas at Austin's Post Graduate Program in Data Science and Analytics, offered by Great Learning. 
+#### The ePortfolio contains seven (7) real-world projects that were completed as part of the University of Texas at Austin's Post Graduate Program in Data Science and Analytics, offered by Great Learning.
 #### Each project was written in Python using various key libraries such as: 
 - NumPy
 - Pandas
@@ -32,6 +32,26 @@
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/renewind.jpeg" alt="Alt text" width="50%">
 </p>
 
+I successfully completed the ReneWind project as part of the Supervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my supervised learning (classification modeling), hyperparameter tuning, exploratory data analysis, and data science expertise.
+
+Project Overview:
+In the ReneWind project, I played the role of a Data Scientist for a company focused on improving the machinery and processes involved in wind energy production. "ReneWind" aimed to leverage machine learning to predict generator failures in wind turbines using sensor data. The objective was to develop a predictive maintenance model to identify potential failures before they occur, thereby reducing operational and maintenance costs. By analyzing various environmental factors and turbine-specific features, the model helps in proactive maintenance and operational efficiency.
+
+* [ReneWind Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_ReneWind_JerryGonzalez.html)
+
+Skills Demonstrated:
+Data Cleaning and Preprocessing: Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
+Exploratory Data Analysis (EDA): Applied EDA techniques to discover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
+Data Visualization: Created various visualizations to effectively communicate data insights and support decision-making.
+Feature Engineering and Selection: Engineered new features to enhance model performance and conducted feature selection to identify the most relevant predictors.
+Correlation Analysis: Examined relationships between variables to determine significant predictors and understand data dependencies.
+Supervised Learning Algorithms: Developed and evaluated several classification models, including logistic regression, decision trees, and random forests, to predict generator failures. Employed model validation techniques such as cross-validation to ensure model robustness and reliability.
+Imbalanced Data Handling: Implemented strategies to address class imbalance in the dataset, improving model accuracy for minority classes.
+Hyperparameter Tuning: Used techniques like GridSearchCV to optimize model parameters and enhance performance.
+#EDA, #ClassificationModel, #HyperparameterTuning, #MachineLearning, #DataPreprocessing, #ModelEvaluation, #CrossValidation, #RandomForest, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore
+
+This project not only honed my skills in classification modeling and predictive maintenance but also demonstrated my ability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
+
 # Welcome to My Easy Visa Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/easy_visa.jpeg" alt="Alt text" width="50%">
@@ -58,8 +78,6 @@ In the EasyVisa project, I played the role of a Data Scientist from the Office o
 #BaggingClassifier, #GridSearchCV, #FeatureSelection, #HyperparameterTuning, #MachineLearning, #DataPreprocessing, #ModelEvaluation, #CrossValidation, #RandomForest, #AdaBoost, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore
 
 This project not only sharpened my skills in advanced classification modeling, feature engineering, and model deployment but also demonstrated my capability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
-
-
 
 # Welcome to My INN Hotel Project Work!
 <p align="center">
