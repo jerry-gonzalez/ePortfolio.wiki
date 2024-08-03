@@ -4,9 +4,9 @@
 #### My Grade Sheet
 
 #### Technologies
-* Programming Languar: Python
-* Environment: Anaconda
-* Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+* **Programming Language:** Python
+* **Environment: **Anaconda
+* **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
 #### Core Competencies
 * **Exploratory Data Analysis**: Proficient in use of statistical and graphical techniques to uncover underlying patterns, anomalies, and relationships within a dataset, providing crucial insights that inform subsequent data processing and modeling steps.
