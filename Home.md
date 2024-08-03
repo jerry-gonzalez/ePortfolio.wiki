@@ -1,10 +1,8 @@
 # Welcome to My Data Science ePortfolio!
 #### The ePortfolio contains seven (7) real-world projects that were completed as part of the University of Texas at Austin's Post Graduate Program in Data Science and Analytics, offered by Great Learning.
-#### Each project was written in Python using various key libraries such as: 
-- NumPy
-- Pandas
-- Matplotlib
-- SciPyScikit-learn
+
+#### Technologies
+* Python,Anaconda,NumPy,Pandas,
 
 #### Core Competencies
 * **Exploratory Data Analysis**: Proficient in use of statistical and graphical techniques to uncover underlying patterns, anomalies, and relationships within a dataset, providing crucial insights that inform subsequent data processing and modeling steps.
@@ -26,6 +24,26 @@
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/trade_ahead.jpeg" alt="Alt text" width="50%">
 </p>
+
+I successfully completed the Trade&Ahead project as part of the Unsupervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my skills in clustering analysis, exploratory data analysis, and data science expertise.
+
+### Project Overview:
+In the Trade&Ahead project, I assumed the role of a Data Scientist for a financial consultancy firm that provides personalized investment strategies. The objective was to analyze stock price data and financial indicators for companies listed on the New York Stock Exchange. By grouping stocks based on their attributes, I aimed to identify clusters of stocks with similar characteristics and minimal correlation. This clustering approach helps in creating a diversified portfolio, minimizing risks, and maximizing returns under various market conditions.
+
+* [Trade&Ahead Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj7_trade_ahead/Project7_TradeAhead_JerryGonzalez.html)
+
+### Skills Demonstrated:
+* **Data Cleaning and Preprocessing:** Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
+* **Exploratory Data Analysis (EDA):** Applied EDA techniques to uncover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
+* **Data Visualization:** Created various visualizations to effectively communicate data insights and support decision-making.
+* **Clustering Analysis:** Implemented clustering algorithms, such as K-means and hierarchical clustering, to group stocks based on their financial attributes.
+* **Feature Engineering and Selection:** Engineered new features to enhance model performance and conducted feature selection to identify the most relevant predictors.
+* **Correlation Analysis:** Examined relationships between variables to determine significant predictors and understand data dependencies.
+* **Unsupervised Learning Algorithms:** Developed and evaluated clustering models to identify distinct groups of stocks. Employed techniques like silhouette analysis to ensure model robustness and reliability.
+
+#EDA, #Clustering, #KMeans, #HierarchicalClustering, #UnsupervisedLearning, #DataPreprocessing, #ModelEvaluation, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #SilhouetteScore
+
+This project not only enhanced my skills in clustering analysis and unsupervised learning but also demonstrated my ability to derive actionable insights from financial data. By effectively grouping stocks and identifying diversification opportunities, I can contribute to developing robust investment strategies. This experience has thoroughly prepared me for advanced roles in data science and financial analytics.
 
 # Welcome to My ReneWind Project Work!
 <p align="center">
