@@ -6,6 +6,22 @@
 - Matplotlib
 - SciPyScikit-learn
 
+#### Core Competencies
+* **Exploratory Data Analysis**: Proficient in use of statistical and graphical techniques to uncover underlying patterns, anomalies, and relationships within a dataset, providing crucial insights that inform subsequent data processing and modeling steps.
+* **Statistical Analysis**: Proficient in statistical methods, hypothesis testing, and regression analysis.
+* **Data Visualization**: Expertise in creating insightful visualizations using tools like Tableau, Power BI, or Matplotlib.
+* **Machine Learning**: Skilled in developing and implementing machine learning algorithms and models (supervised and unsupervised).
+* **Programming**: Proficient in Python and SQL for data manipulation and analysis.
+* **Data Wrangling**: Strong skills in cleaning, transforming, and processing large datasets.
+* **Predictive Modeling**: Proficiency in building and deploying predictive models for various business applications.
+* **Data Mining**: Expertise in extracting meaningful patterns and insights from large datasets.
+* **Database Management**: Knowledgeable in relational databases (Oracle, MS SQL Server, MySQL).
+* **Big Data Technologies**: Experience with Splunk.
+* **Business Acumen**: Ability to translate complex data insights into strategic business recommendations.
+* **Problem Solving**: Excellent analytical and problem-solving abilities.
+* **Collaboration**: Experience working in cross-functional teams and collaborating with business units.
+* **Communication Skills**: Strong verbal and written communication skills for presenting findings to stakeholders.
+
 # Welcome to My Trade & Ahead Project Work!
 <p align="center">
    <img src="https://jerry-gonzalez.github.io/ePortfolio/DS/assets/images/trade_ahead.jpeg" alt="Alt text" width="50%">
