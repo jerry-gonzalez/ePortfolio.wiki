@@ -51,7 +51,7 @@ In the ReneWind project, I played the role of a Data Scientist for a company foc
 
 #EDA, #ClassificationModel, #HyperparameterTuning, #MachineLearning, #DataPreprocessing, #ModelEvaluation, #CrossValidation, #RandomForest, #LogisticRegression, #DataVisualization, #ScikitLearn, #Pandas, #Numpy, #Matplotlib, #Seaborn, #DataCleaning, #AccuracyScore
 
-This project not only honed my skills in classification modeling and predictive maintenance but also demonstrated my ability to develop sophisticated ML solutions that significantly enhance operational efficiency and strategic decision-making. This experience positions me exceptionally well for advanced roles in data science and business analytics.
+This project sharpened my skills in classification modeling and predictive maintenance, allowing me to accurately predict generator failures and enable proactive maintenance for wind turbines. By handling complex datasets with 40 predictor variables and employing techniques like hyperparameter tuning and imbalanced data handling, I enhanced model performance significantly. This experience equipped me to develop robust ML solutions that improve operational efficiency and strategic decision-making, preparing me well for advanced roles in data science and business analytics.
 
 # Welcome to My Easy Visa Project Work!
 <p align="center">
