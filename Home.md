@@ -1,8 +1,12 @@
 # Welcome to My Data Science ePortfolio!
 #### The ePortfolio contains seven (7) real-world projects that were completed as part of the University of Texas at Austin's Post Graduate Program in Data Science and Analytics, offered by Great Learning.
 
+#### My Grade Sheet
+
 #### Technologies
-* Python,Anaconda,NumPy,Pandas,
+* Programming Languar: Python
+* Environment: Anaconda
+* Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
 #### Core Competencies
 * **Exploratory Data Analysis**: Proficient in use of statistical and graphical techniques to uncover underlying patterns, anomalies, and relationships within a dataset, providing crucial insights that inform subsequent data processing and modeling steps.
