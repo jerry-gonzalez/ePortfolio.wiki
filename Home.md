@@ -5,7 +5,7 @@
 
 #### Technologies
 * **Programming Language:** Python
-* **Environment: **Anaconda
+* **Environment:** Anaconda
 * **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
 #### Core Competencies
