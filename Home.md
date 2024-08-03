@@ -34,12 +34,12 @@
 
 I successfully completed the ReneWind project as part of the Supervised Learning Foundations course in the University of Texas at Austin's Post Graduate Program in Data Science and Business Analytics, offered by Great Learning. This project was instrumental in enhancing my supervised learning (classification modeling), hyperparameter tuning, exploratory data analysis, and data science expertise.
 
-Project Overview:
+### Project Overview:
 In the ReneWind project, I played the role of a Data Scientist for a company focused on improving the machinery and processes involved in wind energy production. "ReneWind" aimed to leverage machine learning to predict generator failures in wind turbines using sensor data. The objective was to develop a predictive maintenance model to identify potential failures before they occur, thereby reducing operational and maintenance costs. By analyzing various environmental factors and turbine-specific features, the model helps in proactive maintenance and operational efficiency.
 
 * [ReneWind Project Python Code and Analysis](https://jerry-gonzalez.github.io/ePortfolio/DS/prj5_easy_visa/Project5_ReneWind_JerryGonzalez.html)
 
-Skills Demonstrated:
+### Skills Demonstrated:
 * **Data Cleaning and Preprocessing:** Conducted thorough data cleaning, including missing value treatment, feature engineering, and outlier detection. Prepared the dataset by encoding categorical variables and normalizing data.
 * **Exploratory Data Analysis (EDA):** Applied EDA techniques to discover patterns and insights within the dataset. Used descriptive statistics to summarize key data points and identify trends.
 * **Data Visualization:** Created various visualizations to effectively communicate data insights and support decision-making.
